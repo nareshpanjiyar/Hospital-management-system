@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f6f8fb">
+  <title>Workspace | HavenCare</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/css/styles.css">
+</head>
+<body class="workspace-page">
+  <div class="workspace-shell">
+    <aside class="sidebar" id="sidebar">
+      <a class="brand sidebar-brand" href="/"><span class="brand-mark">+</span><span>Haven<span class="brand-light">Care</span></span></a>
+      <div class="workspace-label">YOUR WORKSPACE</div>
+      <nav id="side-nav" class="side-nav" aria-label="Workspace navigation"></nav>
+      <div class="sidebar-help"><div class="help-spark">✳</div><strong>Here for your health.</strong><span>Need a hand? Your care team is just a call away.</span></div>
+      <button class="side-logout" id="logout-button"><span>↪</span> Sign out</button>
+    </aside>
+    <div class="workspace-main">
+      <header class="workspace-topbar"><button class="menu-toggle" id="menu-toggle" aria-label="Toggle navigation">☰</button><div><span class="topbar-kicker">HAVENCARE · CARE PORTAL</span><h1 id="page-title">Your overview</h1></div><div class="user-chip"><span class="user-avatar" id="user-avatar">H</span><span><strong id="user-name">Welcome</strong><small id="user-role"></small></span></div></header>
+      <main class="workspace-content" id="workspace-content"><div class="loading-card">Opening your workspace <span class="loading-dots">···</span></div></main>
+      <footer class="workspace-footer">A little more human, every day. <span>HavenCare</span></footer>
+    </div>
+  </div>
+  <div class="toast-region" id="toast-region" aria-live="polite"></div>
+  <dialog class="record-dialog" id="record-dialog"><div class="record-dialog-inner"><button class="dialog-close" type="button" aria-label="Close" data-close-record>×</button><div id="record-form-container"></div></div></dialog>
+  <script src="/js/app.js" defer></script>
+</body>
+</html>
